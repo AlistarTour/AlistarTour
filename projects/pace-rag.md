@@ -5,6 +5,8 @@
 
 我想检验在共用同一检索索引和生成模型时，按需检索能节省多少端到端时间，以及答案质量的差异有多大。
 
+`Python` `Elasticsearch BM25` `Llama 3.1 8B` `配对 Bootstrap`
+
 ## 实验设计
 
 - 在 Natural Questions、TriviaQA 和 HotpotQA 上各固定 500 道题。五种策略共用 BM25 索引和生成模型，同一数据集内逐题比较。
@@ -22,5 +24,11 @@
 在这套实验条件下，按需检索在三个数据集上都缩短了平均耗时。按题配对后，三个数据集的 F1 差值的 95% 置信区间均包含 0，回答质量差异的方向仍有不确定性。
 
 数据来自论文终稿表 I 和第 IV 节。
+
+## 项目文档
+
+| 文档 | 内容 |
+| --- | --- |
+| [评测协议](../docs/pace-rag/experiment-protocol.md) | 五种对照策略、数据集与参数、计分和计时的口径 |
 
 [返回 GitHub 主页](https://github.com/AlistarTour)
